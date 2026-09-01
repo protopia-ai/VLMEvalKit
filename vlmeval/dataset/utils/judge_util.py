@@ -22,7 +22,8 @@ def build_judge(**kwargs):
             'gpt-4o': 'gpt-4o-2024-05-13',
             'gpt-4o-0806': 'gpt-4o-2024-08-06',
             'gpt-4o-1120': 'gpt-4o-2024-11-20',
-            'gpt-4o-mini': 'gpt-4o-mini-2024-07-18',
+            'gpt-4o-mini': 'gpt-4o-mini',  # dated snapshot gpt-4o-mini-2024-07-18
+            # is not in this OpenAI project's model allowlist (confirmed via /v1/models)
             'qwen-7b': 'Qwen/Qwen2.5-7B-Instruct',
             'qwen-72b': 'Qwen/Qwen2.5-72B-Instruct',
             'deepseek': 'deepseek-ai/DeepSeek-V3',
